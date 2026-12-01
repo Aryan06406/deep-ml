@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:18:59.859Z",
+  "generated_at": "2026-12-01T15:14:37.930Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -548,6 +548,17 @@
       "last_pushed_at": "2026-12-01T13:18:57.611Z",
       "language": "python",
       "lines": 8
+    },
+    "math:47": {
+      "kind": "math",
+      "id": "47",
+      "title": "Gram–Schmidt and Orthonormal Bases",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/47",
+      "path": "math/0047-gram-schmidt-and-orthonormal-bases",
+      "first_solved_at": "2026-12-01T15:14:36.919Z",
+      "last_pushed_at": "2026-12-01T15:14:36.919Z"
     }
   }
 }
