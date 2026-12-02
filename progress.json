@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:50:08.398Z",
+  "generated_at": "2026-12-02T16:58:36.591Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -685,6 +685,17 @@
       "last_pushed_at": "2026-12-02T16:50:06.759Z",
       "language": "python",
       "lines": 21
+    },
+    "math:16": {
+      "kind": "math",
+      "id": "16",
+      "title": "Eigendecomposition and SVD",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/16",
+      "path": "math/0016-eigendecomposition-and-svd",
+      "first_solved_at": "2026-12-02T16:58:34.994Z",
+      "last_pushed_at": "2026-12-02T16:58:34.994Z"
     }
   }
 }
