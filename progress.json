@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:50:04.794Z",
+  "generated_at": "2026-12-02T18:05:15.114Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -733,6 +733,19 @@
       "last_pushed_at": "2026-12-02T17:50:03.032Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:872": {
+      "kind": "problem",
+      "id": "872",
+      "title": "Truncated SVD Rank-r Approximation of Weight Updates",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/872",
+      "path": "problems/0872-truncated-svd-rank-r-approximation-of-weight-updates",
+      "first_solved_at": "2026-12-02T18:05:13.524Z",
+      "last_pushed_at": "2026-12-02T18:05:13.524Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
