@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:39:51.755Z",
+  "generated_at": "2026-12-02T17:44:10.387Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -707,6 +707,19 @@
       "path": "math/0050-positive-definite-matrices-and-quadratic-forms",
       "first_solved_at": "2026-12-02T17:39:50.165Z",
       "last_pushed_at": "2026-12-02T17:39:50.165Z"
+    },
+    "problem:6": {
+      "kind": "problem",
+      "id": "6",
+      "title": "Calculate Eigenvalues of a Matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/6",
+      "path": "problems/0006-calculate-eigenvalues-of-a-matrix",
+      "first_solved_at": "2026-12-02T17:44:08.369Z",
+      "last_pushed_at": "2026-12-02T17:44:08.369Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
