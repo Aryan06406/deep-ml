@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**58** solved · 40 problems · 1 labs · 17 math · 0 intuition
+**59** solved · 41 problems · 1 labs · 17 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -52,6 +52,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Quotient Rule for Derivatives](https://www.deep-ml.com/problems/312) | medium | 2026-10-02 | [solution](problems/0312-quotient-rule-for-derivatives) |
 | [StandardScaler Fit and Transform](https://www.deep-ml.com/problems/842) | medium | 2026-10-18 | [solution](problems/0842-standardscaler-fit-and-transform) |
 | [QR Decomposition](https://www.deep-ml.com/problems/201) | hard | 2026-12-02 | [solution](problems/0201-qr-decomposition) |
+| [SVD of a 2x2 Matrix](https://www.deep-ml.com/problems/28) | hard | 2026-12-02 | [solution](problems/0028-svd-of-a-2x2-matrix) |
 
 ## Labs
 
