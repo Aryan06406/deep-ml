@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:14:37.930Z",
+  "generated_at": "2026-12-02T13:51:43.279Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -559,6 +559,17 @@
       "path": "math/0047-gram-schmidt-and-orthonormal-bases",
       "first_solved_at": "2026-12-01T15:14:36.919Z",
       "last_pushed_at": "2026-12-01T15:14:36.919Z"
+    },
+    "math:48": {
+      "kind": "math",
+      "id": "48",
+      "title": "Pseudoinverse and Minimum-Norm Least Squares",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/48",
+      "path": "math/0048-pseudoinverse-and-minimum-norm-least-squares",
+      "first_solved_at": "2026-12-02T13:51:41.591Z",
+      "last_pushed_at": "2026-12-02T13:51:41.591Z"
     }
   }
 }
