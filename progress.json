@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:03:25.348Z",
+  "generated_at": "2026-12-03T14:14:52.825Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -796,6 +796,19 @@
       "last_pushed_at": "2026-12-03T14:03:22.681Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:822": {
+      "kind": "problem",
+      "id": "822",
+      "title": "Gaussian Random Projection (Johnson-Lindenstrauss)",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/822",
+      "path": "problems/0822-gaussian-random-projection-johnson-lindenstrauss",
+      "first_solved_at": "2026-12-03T14:14:49.987Z",
+      "last_pushed_at": "2026-12-03T14:14:49.987Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
