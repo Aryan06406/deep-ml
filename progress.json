@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:05:15.114Z",
+  "generated_at": "2026-12-03T13:35:34.359Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -746,6 +746,19 @@
       "last_pushed_at": "2026-12-02T18:05:13.524Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:876": {
+      "kind": "problem",
+      "id": "876",
+      "title": "Analyze Singular Value Spectrum to Determine Intrinsic Rank",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/876",
+      "path": "problems/0876-analyze-singular-value-spectrum-to-determine-intrinsic-rank",
+      "first_solved_at": "2026-12-03T13:35:31.603Z",
+      "last_pushed_at": "2026-12-03T13:35:31.603Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
