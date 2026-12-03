@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:43:42.775Z",
+  "generated_at": "2026-12-03T13:44:12.504Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -769,7 +769,7 @@
       "url": "https://www.deep-ml.com/problems/739",
       "path": "problems/0739-newton-schulz-iteration-for-approximate-orthogonalization",
       "first_solved_at": "2026-12-03T13:43:40.311Z",
-      "last_pushed_at": "2026-12-03T13:43:40.311Z",
+      "last_pushed_at": "2026-12-03T13:44:10.100Z",
       "language": "python",
       "lines": 28
     }
