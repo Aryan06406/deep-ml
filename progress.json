@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:02:04.158Z",
+  "generated_at": "2026-12-03T14:03:25.348Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -783,6 +783,19 @@
       "path": "math/0049-pca-via-covariance-eigendecomposition",
       "first_solved_at": "2026-12-03T14:02:01.458Z",
       "last_pushed_at": "2026-12-03T14:02:01.458Z"
+    },
+    "problem:37": {
+      "kind": "problem",
+      "id": "37",
+      "title": "Calculate Correlation Matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/37",
+      "path": "problems/0037-calculate-correlation-matrix",
+      "first_solved_at": "2026-12-03T14:03:22.681Z",
+      "last_pushed_at": "2026-12-03T14:03:22.681Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
