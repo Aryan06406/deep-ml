@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**66** solved · 46 problems · 1 labs · 19 math · 0 intuition
+**67** solved · 46 problems · 2 labs · 19 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -64,6 +64,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Train a Linear Regression Model](https://www.deep-ml.com/labs/18) | easy | 2026-12-02 | [solution](labs/0018-train-a-linear-regression-model) |
+| [Numpy: Design Your Own Dimensionality Reduction](https://www.deep-ml.com/labs/14) | medium | 2026-12-03 | [solution](labs/0014-numpy-design-your-own-dimensionality-reduction) |
 
 ## Math
 

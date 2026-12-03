@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:16:44.404Z",
+  "generated_at": "2026-12-03T17:22:21.363Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -820,6 +820,19 @@
       "path": "math/0035-matrix-calculus-identities",
       "first_solved_at": "2026-12-03T17:16:41.559Z",
       "last_pushed_at": "2026-12-03T17:16:41.559Z"
+    },
+    "lab:14": {
+      "kind": "lab",
+      "id": "14",
+      "title": "Numpy: Design Your Own Dimensionality Reduction",
+      "difficulty": "medium",
+      "category": "Dimensionality Reduction",
+      "url": "https://www.deep-ml.com/labs/14",
+      "path": "labs/0014-numpy-design-your-own-dimensionality-reduction",
+      "first_solved_at": "2026-12-03T17:22:18.863Z",
+      "last_pushed_at": "2026-12-03T17:22:18.863Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }
